@@ -2,9 +2,9 @@
   "profileId": "MjI5NzQ0MA",
   "contributorId": "2297440",
   "owner": "Sayantan Ghosh",
-  "lastCountrySync": "2026-11-01T10:34:06.797402+00:00",
+  "lastCountrySync": "2026-12-01T21:19:13.297217+00:00",
   "lastObservationSync": "2026-09-27T15:36:11.286694+00:00",
-  "lastPhotoSync": "2026-11-01T10:34:06.797402+00:00",
+  "lastPhotoSync": "2026-12-01T21:19:13.297217+00:00",
   "observationsComplete": true,
   "photoStatus": "public-api-snapshot",
   "countries": [
@@ -18,7 +18,7 @@
     },
     {
       "code": "IN",
-      "count": 541
+      "count": 543
     },
     {
       "code": "ZA",
@@ -5067,6 +5067,7 @@
       "countryCoverage": "first-sighting-and-photos",
       "firstSeenRegion": "IN-RJ",
       "regions": [
+        "IN-KA",
         "IN-RJ"
       ],
       "photo": {
@@ -13585,8 +13586,10 @@
     "Asian Tit (Cinereous)",
     "Cory's/Scopoli's Shearwater",
     "Eastern Red-rumped Swallow (Daurian)",
+    "Greenish Warbler",
     "Lisu Wren-Babbler (undescribed form)",
     "Sulawesi Cuckoo-Dove",
+    "Tickell's Blue Flycatcher",
     "White-browed Shrike-Babbler (Himalayan)"
   ],
   "regions": {
@@ -13613,7 +13616,7 @@
       ],
       [
         "IN-KA",
-        23
+        26
       ],
       [
         "IN-KL",
